@@ -6,7 +6,7 @@
 
 | Задача | Датасет | Цель | Метрики |
 |---|---|---|---|
-| Классификация | [Airline Passenger Satisfaction (Kaggle)](https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction) | Предсказание качества полета | F1-macro, Accuracy |
+| Классификация | [Airline Passenger Satisfaction (Kaggle)](https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction) | Предсказание удовлетворенности полетом | F1, Accuracy, ROC-AUC |
 | Регрессия | [Student Performance Factors (Kaggle)](https://www.kaggle.com/datasets/lainguyn123/student-performance-factors) | прогноз успеваемости студентов | MAE, RMSE, R² |
 ## Структура
 
